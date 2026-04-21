@@ -1,0 +1,14 @@
+﻿  main.cpp
+D:\C++\projects\远程监控服务端\main.cpp(22,10): warning C4473: “printf”: 没有为格式字符串传递足够的参数
+      D:\C++\projects\远程监控服务端\main.cpp(22,10):
+      占位符和其参数预计 1 可变参数，但提供的却是 0 参数
+      D:\C++\projects\远程监控服务端\main.cpp(22,10):
+      缺失的可变参数 1 为格式字符串“%d”所需
+  
+D:\C++\projects\远程监控服务端\main.cpp(33,10): warning C4473: “printf”: 没有为格式字符串传递足够的参数
+      D:\C++\projects\远程监控服务端\main.cpp(33,10):
+      占位符和其参数预计 1 可变参数，但提供的却是 0 参数
+      D:\C++\projects\远程监控服务端\main.cpp(33,10):
+      缺失的可变参数 1 为格式字符串“%d”所需
+  
+  远程监控服务端.vcxproj -> D:\C++\projects\远程监控服务端\x64\Debug\远程监控服务端.exe
